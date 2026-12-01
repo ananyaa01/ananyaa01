@@ -1,13 +1,13 @@
-<img src="assets/header.svg" width="100%" alt="Hey, I'm Ananya. Backend engineer, payment clearing, building with AI. Payments flow into a clearing house before the cutoff."/>
+<img src="Images/header.svg" width="100%" alt="Hey, I'm Ananya. Backend engineer, payment clearing, building with AI. Payments flow into a clearing house before the cutoff."/>
 
 👋 **Backend engineer at JPMorganChase** in Bengaluru, working on payment clearing, and building with AI on the side.
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1400&color=7C3AED&vCenter=true&width=520&height=32&lines=Getting+payments+cleared+before+the+cutoff+%E2%8F%B0;Exactly-once.+Every+time.+No+duplicates.;Building+RAG+systems+that+cite+their+sources+%F0%9F%A4%96" alt="Getting payments cleared before the cutoff. Exactly-once, every time. Building RAG systems that cite their sources."/>
 
-<a href="https://www.ananya-agarwal.com"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/ananya-agarwal-2285081b9/"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"/></a>
-<a href="https://www.instagram.com/ananyaxagarwal_/"><img src="assets/btn-instagram.svg" height="38" alt="Instagram"/></a>
-<a href="mailto:agananya61@gmail.com"><img src="assets/btn-email.svg" height="38" alt="Email"/></a>
+<a href="https://www.ananya-agarwal.com"><img src="Images/btn-portfolio.svg" height="38" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/ananya-agarwal-2285081b9/"><img src="Images/btn-linkedin.svg" height="38" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/ananyaxagarwal_/"><img src="Images/btn-instagram.svg" height="38" alt="Instagram"/></a>
+<a href="mailto:agananya61@gmail.com"><img src="Images/btn-email.svg" height="38" alt="Email"/></a>
 
 > I'm the engineer who gets oddly excited when every payment makes it through clearing before the cutoff, and just as excited when an LLM's answer comes back with exactly the right citation.
 
