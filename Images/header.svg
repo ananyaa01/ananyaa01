@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" role="img" aria-label="Hey, I'm Ananya. Backend engineer, payment clearing, building with AI. Payments flow into a clearing house before the cutoff.">
+  <style>
+    .t{font:700 44px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#7C3AED}
+    .s{font:500 17px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#8b949e}
+    .l{font:600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#8b949e;letter-spacing:1.5px}
+    .track{stroke:#8b949e;stroke-opacity:.35;stroke-width:2;stroke-dasharray:4 6}
+    .dot{fill:#7C3AED;opacity:0;animation:go 4s linear infinite}
+    .d2{animation-delay:1s}.d3{animation-delay:2s}.d4{animation-delay:3s}
+    @keyframes go{
+      0%{transform:translateX(0);fill:#7C3AED;opacity:0}
+      6%{opacity:1}
+      84%{fill:#7C3AED}
+      90%{transform:translateX(262px);fill:#22c55e;opacity:1}
+      100%{transform:translateX(262px);fill:#22c55e;opacity:0}
+    }
+    .box{fill:none;stroke:#7C3AED;stroke-width:2;animation:pulse 1s ease-out infinite}
+    @keyframes pulse{0%,70%{stroke:#7C3AED}85%{stroke:#22c55e}100%{stroke:#7C3AED}}
+    .hand{stroke:#7C3AED;stroke-width:3;stroke-linecap:round;transform-origin:842px 58px;animation:spin 4s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @media (prefers-reduced-motion:reduce){.dot,.hand,.box{animation:none}.dot{opacity:1}}
+  </style>
+  <text class="t" x="0" y="78">Hey, I'm Ananya</text>
+  <text class="s" x="2" y="114">Backend engineer · Payment clearing · Building with AI</text>
+
+  <line class="track" x1="520" y1="150" x2="790" y2="150"/>
+  <circle class="dot" cx="522" cy="150" r="7"/>
+  <circle class="dot d2" cx="522" cy="150" r="7"/>
+  <circle class="dot d3" cx="522" cy="150" r="7"/>
+  <circle class="dot d4" cx="522" cy="150" r="7"/>
+  <text class="l" x="520" y="178">PAYMENTS</text>
+
+  <rect class="box" x="794" y="128" width="96" height="44" rx="8"/>
+  <text class="l" x="842" y="155" text-anchor="middle">CLEARING</text>
+
+  <circle cx="842" cy="58" r="26" fill="none" stroke="#8b949e" stroke-opacity=".5" stroke-width="2"/>
+  <circle cx="842" cy="58" r="3" fill="#7C3AED"/>
+  <line class="hand" x1="842" y1="58" x2="842" y2="40"/>
+  <text class="l" x="842" y="104" text-anchor="middle">CUTOFF</text>
+</svg>
